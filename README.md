@@ -45,7 +45,7 @@ MealsApp/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/meals-app.git
+git clone https://github.com/BenhamadaKhalil/meals-app.git
 ```
 
 ### 2. Install dependencies
@@ -66,7 +66,7 @@ Then scan the QR code using the **Expo Go** app.
 
 ## 📱 App Preview
 
-> Add screenshots here later 👇
+> screenshots later 
 
 ```
 /assets/screenshot1.png
@@ -87,7 +87,7 @@ Then scan the QR code using the **Expo Go** app.
 
 ## 👨‍💻 Author
 
-* GitHub: [your-username](https://github.com/your-username)
+* GitHub: [BenhamadaKhalil](https://github.com/BenhamadaKhalil)
 
 ---
 
@@ -95,15 +95,4 @@ Then scan the QR code using the **Expo Go** app.
 
 If you like this project, give it a ⭐ on GitHub!
 
----
 
-# 🔥 Pro Tip
-
-If you want your GitHub to look **insanely professional**, next I can help you:
-
-* add screenshots (real app preview)
-* improve commit history
-* add badges (Expo, React Native, TypeScript)
-* deploy a demo video/GIF
-
-Just say **“upgrade README”** 🚀
