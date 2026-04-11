@@ -1,6 +1,8 @@
-import { View, Text, Image, StyleSheet, ScrollView } from "react-native";
+import { View, Text, Image, StyleSheet, ScrollView, Button, Pressable } from "react-native";
 import { MEALS } from "../data/dummy-data";
 import { useLayoutEffect } from "react";
+import { ScreenStackHeaderRightView } from "react-native-screens";
+import Ionicon from "@expo/vector-icons/Ionicons";
 
 export default function MealDetail({ route, navigation }: any) {
   const mealId = route.params.mealId;
@@ -9,6 +11,9 @@ export default function MealDetail({ route, navigation }: any) {
   useLayoutEffect(() => {
     navigation.setOptions({
       title: mealTitle,
+      headerRight: () => <Pressable style={({ pressed }) => pressed ? {opacity: 0.7} : null}>
+        <Ionicon name="star" size={24} style={{ color: "black", paddingLeft: 5 }} />
+        </Pressable>,
     });
   }, [navigation, mealTitle]);
   if (!selectedMeal) {
